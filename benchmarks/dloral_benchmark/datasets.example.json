@@ -1,0 +1,28 @@
+{
+  "datasets": [
+    {
+      "name": "UDM10",
+      "result_dir": "../../results_paper_udm10",
+      "gt_dir": "../../data/UDM10/GT",
+      "gt_offset": 1,
+      "pair_mode": "order"
+    },
+    {
+      "name": "SPMCS",
+      "result_dir": "../../results_paper_spmcs",
+      "gt_dir": "../../data/SPMCS/GT",
+      "gt_offset": 1,
+      "spatial": "resize_result"
+    },
+    {
+      "name": "RealVSR",
+      "result_dir": "../../results_paper_realvsr_centercrop",
+      "gt_dir": "../../data/RealVSR/GT_test_centercrop",
+      "gt_offset": 1
+    },
+    {
+      "name": "VideoLQ",
+      "result_dir": "../../results_paper"
+    }
+  ]
+}
